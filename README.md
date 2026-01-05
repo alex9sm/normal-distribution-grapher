@@ -1,5 +1,3 @@
-script to help me do my stat homework faster
-
 run:
 
 pip install -r requirements.txt
